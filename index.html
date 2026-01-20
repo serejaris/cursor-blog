@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Блог Сережи Риса</title>
+    <meta name="description" content="Личный блог про разработку, инструменты и вайбкодинг. Автор: Сережа Рис." />
+    <meta name="author" content="Сережа Рис" />
+    <link rel="canonical" href="/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Блог Сережи Риса" />
+    <meta property="og:description" content="Личный блог про разработку, инструменты и вайбкодинг." />
+    <meta property="og:url" content="/" />
+    <meta property="og:image" content="/assets/og-default.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Блог Сережи Риса" />
+    <meta name="twitter:description" content="Личный блог про разработку, инструменты и вайбкодинг." />
+    <meta name="twitter:image" content="/assets/og-default.svg" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Блог Сережи Риса",
+        "inLanguage": "ru",
+        "author": { "@type": "Person", "name": "Сережа Рис", "url": "/about/" }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <section class="card hero">
+        <h1>Оглавление</h1>
+        <p>Статичный сайт на HTML, чтобы быстро публиковать мысли и гайды.</p>
+      </section>
+
+      <main>
+        <ol class="post-list">
+          <li class="card post-item">
+            <div class="meta-row">
+              <span class="chip">гайд</span>
+              <span class="chip">cursor</span>
+              <time datetime="2026-01-20">2026‑01‑20</time>
+            </div>
+            <a class="title" href="/posts/2026-01-20-kursor-kak-rabotat/">Cursor: как с ним работать — практический гайд</a>
+            <div class="small">Что Cursor умеет, как правильно давать контекст и как проверять результат, чтобы вайбкодинг был безопасным и быстрым.</div>
+          </li>
+        </ol>
+      </main>
+
+      <footer>
+        <div>© <span id="y"></span> Сережа Рис</div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+.DS_Store
+Thumbs.db
+
+# Local env / secrets
+.env
+.env.*
+
+# Vercel
+.vercel
+
+# Node (if ever added)
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs (if ever added)
+dist
+build
+.next
+.cache
+

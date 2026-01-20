@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Об авторе — Сережа Рис</title>
+    <meta name="description" content="Страница автора блога. Автор: Сережа Рис." />
+    <meta name="author" content="Сережа Рис" />
+    <link rel="canonical" href="/about/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Сережа Рис" />
+    <meta property="og:description" content="Автор этого блога: Сережа Рис." />
+    <meta property="og:url" content="/about/" />
+    <meta property="og:image" content="/assets/og-default.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Сережа Рис" />
+    <meta name="twitter:description" content="Автор этого блога: Сережа Рис." />
+    <meta name="twitter:image" content="/assets/og-default.svg" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Сережа Рис",
+        "url": "/about/"
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <main class="card">
+        <article>
+          <h1>Сережа Рис</h1>
+          <p class="small">Автор контента этого сайта.</p>
+          <hr />
+          <p><a href="/">← На главную</a></p>
+        </article>
+      </main>
+
+      <footer>
+        <div>© <span id="y"></span> Сережа Рис</div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

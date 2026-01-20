@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!--
+    ВАЖНО: по стандарту <loc> должен быть абсолютным URL.
+    После первого деплоя замени base на реальный домен (например, https://YOUR_PROJECT.vercel.app).
+  -->
+  <url>
+    <loc>https://YOUR_PROJECT.vercel.app/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://YOUR_PROJECT.vercel.app/about/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://YOUR_PROJECT.vercel.app/posts/2026-01-20-kursor-kak-rabotat/</loc>
+    <lastmod>2026-01-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

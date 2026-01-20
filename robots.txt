@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# После первого деплоя замени домен на свой:
+# Sitemap: https://YOUR_PROJECT.vercel.app/sitemap.xml
+Sitemap: /sitemap.xml
